@@ -5,6 +5,6 @@ Backtracker рекурсивно проверяет, есть ли в указа
 # Установка
 Сначала установите менеджер модулей Python, если он ранее не устанавливался
 
-    apt-get install python-pip
-    pip install --upgrade pip
-    pip install python-telegram-bot
+    # apt-get install python-pip
+    # pip install --upgrade pip
+    # pip install python-telegram-bot
