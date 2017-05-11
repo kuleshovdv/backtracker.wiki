@@ -9,13 +9,13 @@ Backtracker рекурсивно проверяет, есть ли в указа
     # pip install --upgrade pip
 
 Установите модуль Telegram-bot для Python, если он ранее не устанавливался
-    # pip install python-telegram-bot
+     # pip install python-telegram-bot
 
 Установите backtracker из этого репозитория
-    $ cd ~
-    $ git clone https://github.com/kuleshovdv/backtracker.git
-    $ cd backtracker
-
+     $ cd ~
+     $ git clone https://github.com/kuleshovdv/backtracker.git
+     $ cd backtracker
+ 
 # Настройка
 Создайте для себя новый Telegram bot, подробности [тут](https://core.telegram.org/bots). Откройте конфигурационный файл backtracker.conf и укажите полученный от BotFather токен в параметре `Token `раздела `Telegram`.
 
