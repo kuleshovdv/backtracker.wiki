@@ -3,3 +3,7 @@
 Backtracker рекурсивно проверяет, есть ли в указанной папке файлы созданные за последнее время и сообщает о результатах сканирования через Telegram bot.
 
 # Установка
+Сначала установите менеджер модулей Python, если он ранее не устанавливался
+`# apt-get install python-pip
+# pip install --upgrade pip
+# pip install python-telegram-bot`
