@@ -9,12 +9,14 @@ Backtracker рекурсивно проверяет, есть ли в указа
     # pip install --upgrade pip
 
 Установите модуль Telegram-bot для Python, если он ранее не устанавливался
-     # pip install python-telegram-bot
+
+    # pip install python-telegram-bot
 
 Установите backtracker из этого репозитория
-     $ cd ~
-     $ git clone https://github.com/kuleshovdv/backtracker.git
-     $ cd backtracker
+
+    $ cd ~
+    $ git clone https://github.com/kuleshovdv/backtracker.git
+    $ cd backtracker
  
 # Настройка
 Создайте для себя новый Telegram bot, подробности [тут](https://core.telegram.org/bots). Откройте конфигурационный файл backtracker.conf и укажите полученный от BotFather токен в параметре `Token `раздела `Telegram`.
@@ -26,5 +28,7 @@ Backtracker рекурсивно проверяет, есть ли в указа
 В параметре `Hours` раздела `Scan` укажите "свежесть" файлов в часах. Backtracer будет считать файл новым, если с момента его создания прошло не более указанного количества часов.
 
 Запустите backtracker.py из командной строки
+
     $ ./backtracker.py
+
 При первом запуске потребуется определение ID пользователя Telegram, который будет получать уведомления (это не номер телефона). "Поздоровайтесь" со своим telegram ботом, отправив ему команду `/sratr`. В ответ он отправит сообщение, что ID получен и записан в конфигурационный файл. Через несколько можно запустить backtracker повторно для сканирования указанной папки.
